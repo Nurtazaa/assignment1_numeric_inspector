@@ -129,15 +129,15 @@ The smallest part of the number (`88`) is stored first.
 
 Registers after loading the values:
 
-!\[Registers after loading](docs/screenshots/registers-loaded.png)
+![Registers after loading](src/docs/screenshots/registers-loaded.png)
 
 After the division, RAX = 15 and RDX = 5:
 
-!\[Registers after division](docs/screenshots/division.png)
+![Registers after division](src/docs/screenshots/division.png)
 
 All copies and results in memory:
 
-!\[Results in memory](docs/screenshots/memory-results.png)
+![Results in memory](src/docs/screenshots/memory-results.png)
 
 ## E. Instructions to Assemble and Run
 
